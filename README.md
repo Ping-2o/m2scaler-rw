@@ -13,9 +13,6 @@ dart-scaler IOVA space.
 This repository contains the probes and crash oracles we used to observe that
 behaviour, on hardware we own. It is not an exploit and it is not a CVE claim.
 
-The name is `m2scaler-rw` because a repository or folder name cannot contain
-`/`. Read it as "M2Scaler read/write".
-
 ---
 
 ## Context
